@@ -59,7 +59,7 @@ The [contact tests](tests/contact.spec.ts) verify destinations, clickable icons 
 
 ## GitHub Pages
 
-The [manual GitHub Pages workflow](.github/workflows/pages.yml) builds with `NEXT_PUBLIC_BASE_PATH=/smartbuy`, uploads `out/`, and deploys the artifact when run from `main`. Set the Pages source to GitHub Actions before running it. The export uses trailing-slash routes, repo-prefixed asset URLs, static WebP images, and `.nojekyll`. [GitHub Pages configuration](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Next.js static export guide](https://nextjs.org/docs/app/guides/static-exports) · [Pages artifact action](https://github.com/actions/upload-pages-artifact/tree/v5)
+The [GitHub Pages workflow](.github/workflows/pages.yml) runs automatically on pushes to `main`, including merged pull requests. It builds with `NEXT_PUBLIC_BASE_PATH=/smartbuy`, uploads `out/`, and deploys the artifact after the build passes. You can also run it manually from `main`. The Pages source is GitHub Actions. The export uses trailing-slash routes, repo-prefixed asset URLs, static WebP images, and `.nojekyll`. [GitHub Pages configuration](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Next.js static export guide](https://nextjs.org/docs/app/guides/static-exports) · [Pages artifact action](https://github.com/actions/upload-pages-artifact/tree/v5)
 
 To preview that mount locally, run `NEXT_PUBLIC_BASE_PATH=/smartbuy npm run build` followed by `NEXT_PUBLIC_BASE_PATH=/smartbuy npm run preview`, then open `http://127.0.0.1:4173/smartbuy/`. Rebuild without the environment variable for the root mount.
 
