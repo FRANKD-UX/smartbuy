@@ -10,6 +10,14 @@ export default function ContactPage() {
     <div className="contact-grid">
       <section className="panel"><MapPin /><h2>Visit SmartBuy</h2><address>{business.address}</address><a className="button yellow" href={mapsUrl}>Get directions</a></section>
       <section className="panel" id="sales"><Phone /><h2>Sales contacts</h2><ContactLinks whatsapp /><a className="text-link" href={business.social.tiktok}>SmartBuy on TikTok</a></section>
+      <iframe
+        title={`SmartBuy store location — ${business.address}`}
+        src={`https://www.google.com/maps?q=${encodeURIComponent(business.address)}&z=16&output=embed`}
+        loading="lazy"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+        style={{ gridColumn: "1 / -1", width: "100%", height: "clamp(260px, 34vw, 420px)", border: 0, borderRadius: 12 }}
+      />
       <section className="panel" id="enquiries"><h2>Store enquiries</h2><ul><li>{business.delivery}.</li><li>{business.layBy}.</li><li>Ask the sales team to confirm store hours before visiting.</li></ul></section>
       <section className="panel"><h2>About this storefront</h2><p>{disclosure}</p><p>This frontend demonstration was built for the 100 Websites Challenge using historical SmartBuy promotions.</p></section>
     </div>
