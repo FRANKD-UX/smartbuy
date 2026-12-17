@@ -44,3 +44,8 @@ Square product photograph for a retail catalogue. Photorealistic, soft high-key 
 - `3d-wardrobe.webp` — Freestanding light taupe wood three door wardrobe, a narrow central rectangular mirror and two centre drawers, doors closed and straight dark handles
 - `digimark-sewing-machines.webp` — Compact portable white electric domestic sewing machine with mint green accents round dials and small metal needle plate
 - `top-load-washing-machines.webp` — Silver top loading washing machine with smoked glass dark closed lid, raised black rear control panel, seen from slightly above
+
+## Contact platform logos
+
+- `brand/whatsapp.svg` is the green digital glyph from the [Meta WhatsApp Brand Resource Center pack](https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/).
+- `brand/tiktok.svg` is the circular icon exported to SVG from the original artwork in the [TikTok for Developers logo pack](https://developers.tiktok.com/docs/en/getting-started-design-guidelines#download-brand-assets).

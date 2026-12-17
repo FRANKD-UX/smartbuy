@@ -1,5 +1,5 @@
 import { MapPin, Phone } from "lucide-react";
-import { Breadcrumbs, ContactLinks } from "@/components/site-content";
+import { Breadcrumbs, ContactLinks, TikTokLink } from "@/components/site-content";
 import { business, disclosure, mapsUrl } from "@/lib/catalogue";
 
 export const metadata = { title: "Contact & About" };
@@ -9,7 +9,12 @@ export default function ContactPage() {
     <h1>Contact &amp; About</h1>
     <div className="contact-grid">
       <section className="panel"><MapPin /><h2>Visit SmartBuy</h2><address>{business.address}</address><a className="button yellow" href={mapsUrl}>Get directions</a></section>
-      <section className="panel" id="sales"><Phone /><h2>Sales contacts</h2><ContactLinks whatsapp /><a className="text-link" href={business.social.tiktok}>SmartBuy on TikTok</a></section>
+      <section className="panel" id="sales" aria-labelledby="sales-heading">
+        <Phone aria-hidden="true" />
+        <h2 id="sales-heading">Sales contacts</h2>
+        <ContactLinks whatsapp />
+        <TikTokLink />
+      </section>
       <iframe
         title={`SmartBuy store location — ${business.address}`}
         src={`https://www.google.com/maps?q=${encodeURIComponent(business.address)}&z=16&output=embed`}

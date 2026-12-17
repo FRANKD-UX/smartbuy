@@ -19,12 +19,15 @@ The [approved North Star](docs/design/north-star.webp) sets the retail hierarchy
 
 The hero uses editable copy and imagery from [the campaign configuration](lib/campaign.ts). It defaults to the evergreen campaign. Optional seasonal campaigns use UTC date bounds and require a fresh export at each campaign change. A text wordmark preserves legibility at small widths. The Smart Combos feature links the two supplied illustrations to their respective listings. [Asset provenance](docs/ASSETS.md) documents the supplied imagery.
 
+The Sales contacts panel pairs telephone and WhatsApp links in two columns. Each icon and label form a single link with a visible keyboard focus ring. Telephone icons use the storefront palette; the WhatsApp and TikTok SVGs retain their platform colours.
+
 ## Architecture and data
 
 - `app/` contains Next.js App Router pages. Product and department routes are prerendered from the supplied catalogue. `components/` contains the shared navigation, listing, product, cart, enquiry, and contact UI.
 - [Catalogue](data/catalogue.json) and [business](data/business.json) are the source of truth for 30 offerings, nine departments, and two sales contacts. [The typed catalogue module](lib/catalogue.ts) provides route and asset helpers and formats whole-rand amounts with `en-ZA`. [Build validation](scripts/validate-data.mts) checks identifiers, department references, nullable prices, media, contacts, and the four independent luggage amounts. The [catalogue notes](docs/CATALOGUE_NOTES.md) describe the source evidence.
 - The cart and wishlist share a versioned browser storage record. The app validates persisted entries against the catalogue, merges repeated product/option lines, and separates historical fixed-price estimates from from-price, bulk, and enquiry-only items. The price filters use each listing’s advertised amount, including floors and bulk amounts, and omit unknown prices when a range is active. Price sorting places unknown amounts last.
 - Product-specific enquiries start with the chosen product, option, and quantity. Cart enquiries use the editable cart. Names and fulfilment preferences stay in form state. The browser opens a composed WhatsApp draft only when the visitor clicks the link.
+- The Contact page and footer share `ContactLinks` and `TikTokLink`. Contact destinations come from `data/business.json`, and the locally bundled brand SVGs use the same base-path helper as product imagery.
 
 | Route | Purpose |
 | --- | --- |
@@ -48,9 +51,11 @@ npm test
 npm run test:subpath
 ```
 
-Verified on 17 December 2026. ESLint, TypeScript, data validation, and production export passed. Chromium passed all 12 tests at the root and all 12 at `/smartbuy/`.
+Verified on 17 December 2026. ESLint, TypeScript, data validation, and production export passed. Chromium passed all 17 tests at the root and all 17 at `/smartbuy/`.
 
 The browser suite covers 320, 375, 768, and 1440 px layouts, responsive navigation, keyboard focus, catalogue search and empty results, sorting and filter reset, wishlist and cart persistence, variant and quantity arithmetic, historical versus enquiry-only prices, and WhatsApp encoding with intercepted navigation. Each run requested all 46 storefront routes, the original 12 images, and `.nojekyll`. Axe reported zero violations in the six scanned states, including expanded search, filtered results, a populated enquiry, and the open mobile drawer. Desktop and mobile homepage screenshots in `test-results/` were compared with the design boards.
+
+The [contact tests](tests/contact.spec.ts) verify destinations, clickable icons and labels, icon size and alignment, column alignment, keyboard focus, hover states, and no horizontal overflow at the same four widths. The desktop and mobile Axe scans of Sales contacts and the footer reported zero violations. Playwright saves 375px and 1440px review screenshots to `test-results/`.
 
 ## GitHub Pages
 

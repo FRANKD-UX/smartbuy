@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ChevronRight, Clock, CreditCard, Headphones, MapPin, Store, Truck } from "lucide-react";
+import { ArrowRight, ChevronRight, Clock, CreditCard, Headphones, MapPin, Phone, Store, Truck } from "lucide-react";
 import { assetUrl, business, mapsUrl, productById, productPath } from "@/lib/catalogue";
 import { comboCampaigns } from "@/lib/campaign";
 
@@ -39,12 +39,25 @@ export function ComboFeature() {
 }
 
 export function ContactLinks({ whatsapp = false }: { whatsapp?: boolean }) {
-  return <ul className="contact-links">
+  return <ul className={whatsapp ? "contact-links contact-links-paired" : "contact-links"} role="list">
     {business.contacts.map(contact => <li key={contact.name}>
-      <a href={`tel:+${contact.whatsapp}`}>{contact.name} · {contact.display}</a>
-      {whatsapp && <a href={`https://wa.me/${contact.whatsapp}`} target="_blank" rel="noopener noreferrer">WhatsApp {contact.name}</a>}
+      <a className="contact-link" href={`tel:+${contact.whatsapp}`}>
+        <Phone size={22} aria-hidden="true" />
+        <span><span className="contact-number">{contact.display}</span>{" "}<span className="contact-person">· {contact.name}</span></span>
+      </a>
+      {whatsapp && <a className="contact-link" href={`https://wa.me/${contact.whatsapp}`} target="_blank" rel="noopener noreferrer">
+        <Image src={assetUrl("assets/brand/whatsapp.svg")} width={22} height={22} alt="" />
+        <span>WhatsApp {contact.name}</span>
+      </a>}
     </li>)}
   </ul>;
+}
+
+export function TikTokLink() {
+  return <a className="contact-link contact-social" href={business.social.tiktok}>
+    <Image src={assetUrl("assets/brand/tiktok.svg")} width={22} height={22} alt="" />
+    <span>SmartBuy on TikTok</span>
+  </a>;
 }
 
 export function VisitBanner() {
