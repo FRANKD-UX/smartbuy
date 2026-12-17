@@ -1,0 +1,23 @@
+{
+  "name": "SmartBuy Electronics & Furniture",
+  "address": "40 West Street, Parow, Cape Town, South Africa",
+  "social": {
+    "tiktok": "https://www.tiktok.com/@smartbuy_official_"
+  },
+  "contacts": [
+    {
+      "name": "Ali",
+      "display": "061 609 4988",
+      "whatsapp": "27616094988"
+    },
+    {
+      "name": "Mia",
+      "display": "067 582 7293",
+      "whatsapp": "27675827293"
+    }
+  ],
+  "delivery": "Enquire about delivery options and fees",
+  "layBy": "Enquire about lay-by",
+  "hours": null,
+  "policyStatus": "unverified; confirm directly before publication"
+}

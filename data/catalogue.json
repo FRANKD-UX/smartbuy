@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "capturedOn": "2026-12-17",
+  "disclaimer": "Demonstration catalogue populated from SmartBuy public promotional screenshots supplied by Frank. All advertised prices are historical and must be confirmed. No current stock, warranties, delivery fees, discounts, exact product photography or inventory guarantees are established. No live purchases.",
+  "departments": [
+    {
+      "id": "furniture",
+      "name": "Furniture",
+      "illustrativeImage": "assets/departments/furniture.webp"
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "illustrativeImage": "assets/departments/electronics.webp"
+    },
+    {
+      "id": "appliances",
+      "name": "Appliances",
+      "illustrativeImage": "assets/departments/appliances.webp"
+    },
+    {
+      "id": "kitchen-home",
+      "name": "Kitchen & Home",
+      "illustrativeImage": "assets/departments/kitchen-home.webp"
+    },
+    {
+      "id": "home-improvement",
+      "name": "Home Improvement",
+      "illustrativeImage": "assets/departments/home-improvement.webp"
+    },
+    {
+      "id": "travel-lifestyle",
+      "name": "Travel & Lifestyle",
+      "illustrativeImage": "assets/departments/travel-luggage.webp"
+    },
+    {
+      "id": "cleaning",
+      "name": "Cleaning Essentials",
+      "illustrativeImage": "assets/departments/cleaning-storage.webp"
+    },
+    {
+      "id": "storage",
+      "name": "Storage & Organisation",
+      "illustrativeImage": "assets/departments/cleaning-storage.webp"
+    },
+    {
+      "id": "combos",
+      "name": "Combo Deals",
+      "illustrativeImage": "assets/campaigns/living-room-combo.webp",
+      "virtual": true
+    }
+  ],
+  "products": [
+    {
+      "id": "k12-tablet",
+      "slug": "k12-tablet",
+      "name": "K12 10.1-inch tablet",
+      "departmentId": "electronics",
+      "price": {
+        "amount": 1650,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "cast-iron-pot-set",
+      "slug": "cast-iron-pot-set",
+      "name": "7-piece cast iron pot set",
+      "departmentId": "kitchen-home",
+      "price": {
+        "amount": 590,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": true,
+      "media": {
+        "src": "assets/departments/kitchen-home.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative 7-piece cast iron pot set category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "kitchen-appliance-combo",
+      "slug": "kitchen-appliance-combo",
+      "name": "Kitchen appliance & accessories combo",
+      "departmentId": "kitchen-home",
+      "price": {
+        "amount": 1790,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": true,
+      "featured": true,
+      "media": {
+        "src": "assets/campaigns/kitchen-combo.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative Kitchen appliance & accessories combo category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "wallpaper-roll",
+      "slug": "wallpaper-roll",
+      "name": "Wallpaper roll (1.2 × 3 m)",
+      "departmentId": "home-improvement",
+      "price": {
+        "amount": 95,
+        "currency": "ZAR",
+        "type": "bulk",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "square-wallpaper",
+      "slug": "square-wallpaper",
+      "name": "Square wallpaper",
+      "departmentId": "home-improvement",
+      "price": {
+        "amount": 110,
+        "currency": "ZAR",
+        "type": "bulk",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "plastic-storage",
+      "slug": "plastic-storage",
+      "name": "Plastic buckets & storage containers",
+      "departmentId": "storage",
+      "price": {
+        "amount": 50,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": "assets/departments/cleaning-storage.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative Plastic buckets & storage containers category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "goldair-ice-cream-maker",
+      "slug": "goldair-ice-cream-maker",
+      "name": "Goldair 13-in-1 ice cream maker",
+      "departmentId": "appliances",
+      "price": {
+        "amount": null,
+        "currency": "ZAR",
+        "type": "enquire",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": true,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "hisense-chest-freezer",
+      "slug": "hisense-chest-freezer",
+      "name": "Hisense 200L chest freezer",
+      "departmentId": "appliances",
+      "price": {
+        "amount": 3499,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": true,
+      "media": {
+        "src": "assets/departments/appliances.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative Hisense 200L chest freezer category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "cleaning-liquid-combo",
+      "slug": "cleaning-liquid-combo",
+      "name": "Cleaning liquid combo (5 × 5L)",
+      "departmentId": "cleaning",
+      "price": {
+        "amount": 160,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": true,
+      "featured": true,
+      "media": {
+        "src": "assets/departments/cleaning-storage.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative Cleaning liquid combo (5 × 5L) category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "standing-fans",
+      "slug": "standing-fans",
+      "name": "Standing fans",
+      "departmentId": "appliances",
+      "price": {
+        "amount": 170,
+        "currency": "ZAR",
+        "type": "bulk-from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "l2-electric-scooter",
+      "slug": "l2-electric-scooter",
+      "name": "L2 electric scooter",
+      "departmentId": "travel-lifestyle",
+      "price": {
+        "amount": 3190,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": true,
+      "media": {
+        "src": "assets/departments/electric-scooters.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative L2 electric scooter category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "kitchen-cupboard-3pc",
+      "slug": "kitchen-cupboard-3pc",
+      "name": "3-piece kitchen cupboard",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 2999,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "pvc-floor-stickers",
+      "slug": "pvc-floor-stickers",
+      "name": "PVC vinyl flooring stickers",
+      "departmentId": "home-improvement",
+      "price": {
+        "amount": 280,
+        "currency": "ZAR",
+        "type": "bulk",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": "assets/departments/home-improvement.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative PVC vinyl flooring stickers category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "kitchen-cupboard-5pc",
+      "slug": "kitchen-cupboard-5pc",
+      "name": "5-piece kitchen cupboard combo",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 5290,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": true,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "wooden-bunk-bed",
+      "slug": "wooden-bunk-bed",
+      "name": "Wooden bunk bed combo",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 2599,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": true,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "l-shaped-couch-combo",
+      "slug": "l-shaped-couch-combo",
+      "name": "L-shaped couch combo",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 3390,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": true,
+      "featured": true,
+      "media": {
+        "src": "assets/campaigns/living-room-combo.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative L-shaped couch combo category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "l-corner-couch",
+      "slug": "l-corner-couch",
+      "name": "L-corner shape couch",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 2799,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": true,
+      "media": {
+        "src": "assets/campaigns/living-room-combo.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative L-corner shape couch category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2,
+        "additionalFile": "image(20261217-152452).webp"
+      }
+    },
+    {
+      "id": "travelling-trolley-set",
+      "slug": "travelling-trolley-set",
+      "name": "3-piece travelling trolley bag set",
+      "departmentId": "travel-lifestyle",
+      "price": {
+        "amount": 920,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": true,
+      "featured": true,
+      "media": {
+        "src": "assets/departments/travel-luggage.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative 3-piece travelling trolley bag set category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2,
+        "additionalFile": "image(20261217-152506).webp"
+      },
+      "options": [
+        {
+          "id": "small",
+          "label": "Small",
+          "advertisedAmount": 250
+        },
+        {
+          "id": "medium",
+          "label": "Medium",
+          "advertisedAmount": 350
+        },
+        {
+          "id": "large",
+          "label": "Large",
+          "advertisedAmount": 450
+        },
+        {
+          "id": "set",
+          "label": "3-piece set",
+          "advertisedAmount": 920
+        }
+      ]
+    },
+    {
+      "id": "decorative-carpets",
+      "slug": "decorative-carpets",
+      "name": "Decorative carpets",
+      "departmentId": "home-improvement",
+      "price": {
+        "amount": 700,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "yachisa-smart-tv-32",
+      "slug": "yachisa-smart-tv-32",
+      "name": "Yachisa 32-inch smart TV",
+      "departmentId": "electronics",
+      "price": {
+        "amount": 2190,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": true,
+      "media": {
+        "src": "assets/departments/electronics.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative Yachisa 32-inch smart TV category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 2
+      }
+    },
+    {
+      "id": "sound-systems-speakers",
+      "slug": "sound-systems-speakers",
+      "name": "Sound systems & speakers",
+      "departmentId": "electronics",
+      "price": {
+        "amount": 890,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152520).webp"
+      }
+    },
+    {
+      "id": "pvc-ceiling-panels",
+      "slug": "pvc-ceiling-panels",
+      "name": "PVC ceiling panels (10-pack bundle advertised)",
+      "departmentId": "home-improvement",
+      "price": {
+        "amount": 599,
+        "currency": "ZAR",
+        "type": "bulk",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152532).webp"
+      }
+    },
+    {
+      "id": "jvc-tv-sound-system",
+      "slug": "jvc-tv-sound-system",
+      "name": "JVC 75-inch smart TV + ECO sound system",
+      "departmentId": "electronics",
+      "price": {
+        "amount": 15900,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": true,
+      "featured": true,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152549).webp"
+      },
+      "notes": "Advertising shows an ECO soundbar and subwoofer with 75-inch JVC smart TV; confirm precise bundle contents."
+    },
+    {
+      "id": "led-non-smart-tv",
+      "slug": "led-non-smart-tv",
+      "name": "LED non-smart TVs",
+      "departmentId": "electronics",
+      "price": {
+        "amount": 1190,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": "assets/departments/electronics.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative LED non-smart TVs category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152611).webp"
+      }
+    },
+    {
+      "id": "smart-tv-range",
+      "slug": "smart-tv-range",
+      "name": "Smart TVs",
+      "departmentId": "electronics",
+      "price": {
+        "amount": 1550,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": "assets/departments/electronics.webp",
+        "type": "ai-illustration",
+        "alt": "Illustrative Smart TVs category imagery; exact product photo not verified"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152611).webp"
+      }
+    },
+    {
+      "id": "blue-l-shaped-couch",
+      "slug": "blue-l-shaped-couch",
+      "name": "L-shaped couch (blue promotional model)",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 4190,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152619).webp"
+      }
+    },
+    {
+      "id": "sponge-mattress",
+      "slug": "sponge-mattress",
+      "name": "Sponge mattress",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 350,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152640).webp"
+      }
+    },
+    {
+      "id": "3d-wardrobe",
+      "slug": "3d-wardrobe",
+      "name": "3D wardrobe",
+      "departmentId": "furniture",
+      "price": {
+        "amount": 1290,
+        "currency": "ZAR",
+        "type": "advertised",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152713).webp"
+      }
+    },
+    {
+      "id": "digimark-sewing-machines",
+      "slug": "digimark-sewing-machines",
+      "name": "Digimark sewing machines",
+      "departmentId": "appliances",
+      "price": {
+        "amount": 250,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152722).webp"
+      },
+      "notes": "Four models advertised at R250, R450, R490 and R390; confirm the exact model and price with SmartBuy."
+    },
+    {
+      "id": "top-load-washing-machines",
+      "slug": "top-load-washing-machines",
+      "name": "Top-load washing machines (6–21kg advertised range)",
+      "departmentId": "appliances",
+      "price": {
+        "amount": 2499,
+        "currency": "ZAR",
+        "type": "from",
+        "status": "historical-advertisement",
+        "offerDate": "2026-12-17",
+        "availability": "unverified"
+      },
+      "isCombo": false,
+      "featured": false,
+      "media": {
+        "src": null,
+        "type": "pending",
+        "alt": "Exact product image pending"
+      },
+      "source": {
+        "type": "user-supplied-smartbuy-tiktok-screenshot",
+        "batch": 1,
+        "file": "image(20261217-152728).webp"
+      },
+      "notes": "Multiple brands and capacities advertised; no specific model price verified."
+    }
+  ]
+}
