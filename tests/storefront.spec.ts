@@ -236,7 +236,11 @@ test("all static routes and supplied images resolve at the configured mount", as
   const publicFiles = await readdir("public/assets", { recursive: true });
   const assets = publicFiles.filter(file => file.endsWith(".webp")).map(file => `/assets/${file}`);
   expect(routes).toHaveLength(46);
-  expect(assets).toHaveLength(12);
+  expect(assets.length).toBeGreaterThanOrEqual(29);
+  for (const product of catalogue.products) {
+    expect(product.media.src, product.id).toBeTruthy();
+    expect(assets).toContain(`/${product.media.src}`);
+  }
   const responses = await Promise.all([...routes, ...assets, "/.nojekyll"].map(route => request.get(path(route))));
   for (const response of responses) expect(response, response.url()).toBeOK();
   for (const response of responses.slice(0, routes.length)) {

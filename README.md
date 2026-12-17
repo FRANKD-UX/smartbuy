@@ -50,7 +50,7 @@ npm run test:subpath
 
 Verified on 17 December 2026. ESLint, TypeScript, data validation, and production export passed. Chromium passed all 12 tests at the root and all 12 at `/smartbuy/`.
 
-The browser suite covers 320, 375, 768, and 1440 px layouts, responsive navigation, keyboard focus, catalogue search and empty results, sorting and filter reset, wishlist and cart persistence, variant and quantity arithmetic, historical versus enquiry-only prices, and WhatsApp encoding with intercepted navigation. Each run requested all 46 storefront routes, all 12 committed images, and `.nojekyll`. Axe reported zero violations in the six scanned states, including expanded search, filtered results, a populated enquiry, and the open mobile drawer. Desktop and mobile homepage screenshots in `test-results/` were compared with the design boards.
+The browser suite covers 320, 375, 768, and 1440 px layouts, responsive navigation, keyboard focus, catalogue search and empty results, sorting and filter reset, wishlist and cart persistence, variant and quantity arithmetic, historical versus enquiry-only prices, and WhatsApp encoding with intercepted navigation. Each run requested all 46 storefront routes, the original 12 images, and `.nojekyll`. Axe reported zero violations in the six scanned states, including expanded search, filtered results, a populated enquiry, and the open mobile drawer. Desktop and mobile homepage screenshots in `test-results/` were compared with the design boards.
 
 ## GitHub Pages
 
@@ -60,4 +60,4 @@ To preview that mount locally, run `NEXT_PUBLIC_BASE_PATH=/smartbuy npm run buil
 
 ## Known gaps
 
-All 30 offerings await verified product photography. Thirteen listings include labeled representative images and 17 show an image-pending state. The wordmark is provisional. Current prices, stock, offer terms, opening hours, delivery, and lay-by details require confirmation from the retailer. The storefront is an independent portfolio concept with an enquiry-only handoff.
+All 30 offerings await verified product photography. All 30 listings have labelled illustrations. Seventeen use dedicated product renders and thirteen retain their original representative images. The wordmark is provisional. Current prices, stock, offer terms, opening hours, delivery, and lay-by details require confirmation from the retailer. The storefront is an independent portfolio concept with an enquiry-only handoff.
